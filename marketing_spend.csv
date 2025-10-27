@@ -1,0 +1,145 @@
+Month,Region,Product_Category,Campaign_Name,Ad_Spend,Leads_Generated,Sales_Attributed
+July,Noida,Mobile,Instagram Ads,40344,254,212
+July,Noida,Mobile,Facebook Ads,35788,257,153
+July,Noida,Mobile,Google Ads,43793,155,117
+July,Noida,Earphones,Billboards,42839,220,135
+July,Noida,Earphones,Instagram Ads,19385,254,66
+July,Noida,Earphones,Google Ads,44790,265,204
+July,Noida,Smartwatch,Billboards,30125,293,150
+July,Noida,Smartwatch,Influencer Marketing,27682,56,18
+July,Noida,Smartwatch,Google Ads,45794,286,63
+July,Noida,Power Bank,Billboards,34405,131,70
+July,Noida,Power Bank,Google Ads,45414,51,20
+July,Noida,Power Bank,Influencer Marketing,23854,82,20
+July,Lucknow,Mobile,Google Ads,27824,177,144
+July,Lucknow,Mobile,Billboards,41615,80,57
+July,Lucknow,Mobile,Instagram Ads,19341,287,56
+July,Lucknow,Earphones,Influencer Marketing,25835,230,116
+July,Lucknow,Earphones,Facebook Ads,35039,68,26
+July,Lucknow,Earphones,Google Ads,28565,156,58
+July,Lucknow,Smartwatch,Billboards,10840,99,90
+July,Lucknow,Smartwatch,Facebook Ads,20846,61,32
+July,Lucknow,Smartwatch,Influencer Marketing,10565,167,68
+July,Lucknow,Power Bank,Instagram Ads,48658,107,97
+July,Lucknow,Power Bank,Billboards,35689,245,64
+July,Lucknow,Power Bank,Influencer Marketing,26940,253,10
+July,Delhi,Mobile,Google Ads,12580,260,30
+July,Delhi,Mobile,Facebook Ads,19386,229,76
+July,Delhi,Mobile,Influencer Marketing,36224,93,41
+July,Delhi,Earphones,Instagram Ads,43545,113,88
+July,Delhi,Earphones,Google Ads,24260,165,60
+July,Delhi,Earphones,Influencer Marketing,19475,128,26
+July,Delhi,Smartwatch,Google Ads,33147,244,83
+July,Delhi,Smartwatch,Influencer Marketing,42430,283,193
+July,Delhi,Smartwatch,Billboards,27430,67,10
+July,Delhi,Power Bank,Billboards,28722,113,67
+July,Delhi,Power Bank,Influencer Marketing,37115,50,12
+July,Delhi,Power Bank,Facebook Ads,16610,78,42
+July,Ghaziabad,Mobile,Google Ads,23411,238,230
+July,Ghaziabad,Mobile,Influencer Marketing,20073,181,23
+July,Ghaziabad,Mobile,Billboards,48897,268,185
+July,Ghaziabad,Earphones,Instagram Ads,14482,264,94
+July,Ghaziabad,Earphones,Billboards,17400,200,30
+July,Ghaziabad,Earphones,Influencer Marketing,17396,220,35
+July,Ghaziabad,Smartwatch,Google Ads,15241,276,97
+July,Ghaziabad,Smartwatch,Facebook Ads,21530,282,38
+July,Ghaziabad,Smartwatch,Influencer Marketing,24318,296,253
+July,Ghaziabad,Power Bank,Facebook Ads,21324,295,156
+July,Ghaziabad,Power Bank,Billboards,30141,226,31
+July,Ghaziabad,Power Bank,Instagram Ads,49802,191,53
+August,Noida,Mobile,Facebook Ads,14239,146,86
+August,Noida,Mobile,Instagram Ads,39669,290,64
+August,Noida,Mobile,Billboards,21109,216,170
+August,Noida,Earphones,Instagram Ads,21936,78,40
+August,Noida,Earphones,Facebook Ads,46943,80,55
+August,Noida,Earphones,Google Ads,33244,101,19
+August,Noida,Smartwatch,Facebook Ads,48985,90,86
+August,Noida,Smartwatch,Google Ads,44178,236,123
+August,Noida,Smartwatch,Billboards,14001,226,165
+August,Noida,Power Bank,Google Ads,30946,136,118
+August,Noida,Power Bank,Influencer Marketing,35567,190,78
+August,Noida,Power Bank,Facebook Ads,33671,116,70
+August,Lucknow,Mobile,Instagram Ads,45518,263,246
+August,Lucknow,Mobile,Billboards,16806,79,69
+August,Lucknow,Mobile,Influencer Marketing,28015,105,62
+August,Lucknow,Earphones,Instagram Ads,27158,146,122
+August,Lucknow,Earphones,Facebook Ads,32491,174,141
+August,Lucknow,Earphones,Influencer Marketing,43697,246,170
+August,Lucknow,Smartwatch,Billboards,49032,246,47
+August,Lucknow,Smartwatch,Instagram Ads,31113,75,10
+August,Lucknow,Smartwatch,Facebook Ads,29203,88,63
+August,Lucknow,Power Bank,Instagram Ads,33039,267,170
+August,Lucknow,Power Bank,Influencer Marketing,32727,69,25
+August,Lucknow,Power Bank,Billboards,10916,222,136
+August,Delhi,Mobile,Instagram Ads,27625,136,91
+August,Delhi,Mobile,Influencer Marketing,29517,80,51
+August,Delhi,Mobile,Billboards,47696,283,140
+August,Delhi,Earphones,Instagram Ads,46859,164,146
+August,Delhi,Earphones,Google Ads,10690,65,33
+August,Delhi,Earphones,Facebook Ads,21085,174,140
+August,Delhi,Smartwatch,Billboards,35825,274,251
+August,Delhi,Smartwatch,Google Ads,47271,250,150
+August,Delhi,Smartwatch,Facebook Ads,10897,248,121
+August,Delhi,Power Bank,Facebook Ads,45454,70,28
+August,Delhi,Power Bank,Google Ads,25150,199,170
+August,Delhi,Power Bank,Billboards,26799,241,94
+August,Ghaziabad,Mobile,Facebook Ads,47030,177,81
+August,Ghaziabad,Mobile,Billboards,35385,278,18
+August,Ghaziabad,Mobile,Influencer Marketing,49384,274,267
+August,Ghaziabad,Earphones,Influencer Marketing,47138,287,29
+August,Ghaziabad,Earphones,Billboards,29945,282,230
+August,Ghaziabad,Earphones,Google Ads,45141,66,34
+August,Ghaziabad,Smartwatch,Influencer Marketing,41205,245,103
+August,Ghaziabad,Smartwatch,Instagram Ads,22674,136,60
+August,Ghaziabad,Smartwatch,Google Ads,32353,203,193
+August,Ghaziabad,Power Bank,Facebook Ads,27118,214,130
+August,Ghaziabad,Power Bank,Instagram Ads,23280,204,182
+August,Ghaziabad,Power Bank,Google Ads,29285,177,119
+September,Noida,Mobile,Facebook Ads,26226,86,80
+September,Noida,Mobile,Billboards,30256,80,64
+September,Noida,Mobile,Influencer Marketing,19784,215,197
+September,Noida,Earphones,Facebook Ads,45157,275,28
+September,Noida,Earphones,Instagram Ads,21219,233,23
+September,Noida,Earphones,Google Ads,43312,59,25
+September,Noida,Smartwatch,Facebook Ads,45007,113,71
+September,Noida,Smartwatch,Billboards,45395,268,134
+September,Noida,Smartwatch,Google Ads,37050,129,68
+September,Noida,Power Bank,Instagram Ads,38083,146,28
+September,Noida,Power Bank,Google Ads,45476,71,18
+September,Noida,Power Bank,Billboards,15914,66,53
+September,Lucknow,Mobile,Instagram Ads,30472,94,17
+September,Lucknow,Mobile,Facebook Ads,34783,195,134
+September,Lucknow,Mobile,Billboards,23824,253,15
+September,Lucknow,Earphones,Google Ads,18118,54,25
+September,Lucknow,Earphones,Influencer Marketing,17953,226,91
+September,Lucknow,Earphones,Instagram Ads,24674,231,198
+September,Lucknow,Smartwatch,Facebook Ads,43927,180,34
+September,Lucknow,Smartwatch,Influencer Marketing,20745,118,64
+September,Lucknow,Smartwatch,Billboards,31159,260,91
+September,Lucknow,Power Bank,Billboards,35745,174,25
+September,Lucknow,Power Bank,Facebook Ads,48910,129,120
+September,Lucknow,Power Bank,Instagram Ads,49973,218,144
+September,Delhi,Mobile,Facebook Ads,22109,284,169
+September,Delhi,Mobile,Billboards,12597,199,153
+September,Delhi,Mobile,Instagram Ads,49452,193,85
+September,Delhi,Earphones,Billboards,27040,278,73
+September,Delhi,Earphones,Google Ads,40554,138,22
+September,Delhi,Earphones,Instagram Ads,36372,61,50
+September,Delhi,Smartwatch,Influencer Marketing,39048,263,59
+September,Delhi,Smartwatch,Facebook Ads,46331,186,38
+September,Delhi,Smartwatch,Instagram Ads,23923,222,26
+September,Delhi,Power Bank,Instagram Ads,37703,275,55
+September,Delhi,Power Bank,Facebook Ads,12114,246,151
+September,Delhi,Power Bank,Billboards,45862,280,103
+September,Ghaziabad,Mobile,Influencer Marketing,32257,286,63
+September,Ghaziabad,Mobile,Billboards,35737,266,86
+September,Ghaziabad,Mobile,Google Ads,22047,90,64
+September,Ghaziabad,Earphones,Facebook Ads,25588,110,95
+September,Ghaziabad,Earphones,Influencer Marketing,30067,98,82
+September,Ghaziabad,Earphones,Instagram Ads,11971,51,41
+September,Ghaziabad,Smartwatch,Instagram Ads,21441,294,132
+September,Ghaziabad,Smartwatch,Billboards,24677,220,86
+September,Ghaziabad,Smartwatch,Influencer Marketing,28055,108,74
+September,Ghaziabad,Power Bank,Influencer Marketing,17632,61,13
+September,Ghaziabad,Power Bank,Facebook Ads,25732,254,104
+September,Ghaziabad,Power Bank,Instagram Ads,19340,90,16
